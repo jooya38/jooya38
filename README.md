@@ -23,7 +23,6 @@
 | | |
 |---|---|
 | 🔬 | **HANSEL** — AI 웹 에이전트 답변 검증 HCI 연구 (미국 UC Irvine 연구), **[arXiv 2저자](https://arxiv.org/abs/2606.18671) · NeurIPS 2026 워크숍 포스터 채택** |
-| 🚀 | **KORICO** — 외국인 행정·비자 AI 플랫폼, 2026 학생 창업유망팀 300+ (U300) |
 | ⛪ | **[대치2동 성당 홈페이지 리뉴얼](https://www.dc2.or.kr/)** — 5인 프리랜서 팀, 프론트엔드 · RAG 챗봇 성능 개선 · 관리자 매뉴얼 · 2026.11 공개 후 운영 중 (본당 신자 약 6,800명 · 매주 성당을 찾는 신자 약 1,800명) |
 | 🏯 | **[도깨비마실](https://github.com/Doggabimasil/doggabimasil-monorepo)** — 유적지 해설 · AI 질문 앱, Spring Boot 서버 구성 · Lightsail 배포, **원스토어 출시** · Google Play 사용자 테스트 중 |
 
