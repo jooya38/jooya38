@@ -22,8 +22,9 @@
 
 | | |
 |---|---|
-| 🔬 | **HANSEL** — AI 웹 에이전트 답변 검증 HCI 연구 (UC Irvine), **[arXiv 2저자](https://arxiv.org/abs/2606.18671) · NeurIPS 2026 워크숍 포스터 채택** |
-| ⛪ | **[대치2동 성당 홈페이지](https://www.dc2.or.kr/)** — 2026.11 공개 · 운영 중, 본당 신자 약 6,800명 · 매주 성당을 찾는 신자 약 1,800명 대상 |
+| 🔬 | **HANSEL** — AI 웹 에이전트 답변 검증 HCI 연구 (미국 UC Irvine 연구), **[arXiv 2저자](https://arxiv.org/abs/2606.18671) · NeurIPS 2026 워크숍 포스터 채택** |
+| 🚀 | **KORICO** — 외국인 행정·비자 AI 플랫폼, 2026 학생 창업유망팀 300+ (U300) |
+| ⛪ | **[대치2동 성당 홈페이지 리뉴얼](https://www.dc2.or.kr/)** — 5인 프리랜서 팀, 프론트엔드 · RAG 챗봇 성능 개선 · 관리자 매뉴얼 · 2026.11 공개 후 운영 중 (본당 신자 약 6,800명 · 매주 성당을 찾는 신자 약 1,800명) |
 | 🏯 | **[도깨비마실](https://github.com/Doggabimasil/doggabimasil-monorepo)** — 유적지 해설 · AI 질문 앱, Spring Boot 서버 구성 · Lightsail 배포, **원스토어 출시** · Google Play 사용자 테스트 중 |
 
 </div>
@@ -45,16 +46,16 @@
 | **기간** | **활동 기관** | **활동 내용** |
 |----------|---------------|---------------|
 | 2023.03 ~ | Kookmin Univ. | 국민대학교 소프트웨어학부 재학 |
-| 2023.03 ~ 2026.02 | KOSS | 국민대 오픈소스 SW 동아리 — 홍보부원 → 총무 → **부회장(2025.02~2026.02, ~100명)**, 스터디 7개 운영 |
+| 2023.03 ~ 2026.02 | KOSS | 국민대 오픈소스 SW 동아리 — 운영진(홍보부원) → 총무부장 → **부회장(2025.02~2026.02, ~100명)**, 스터디 7개 운영 |
 | 2023.09 ~ 2024.08 | SK LOOKIE | 청년 소셜 이노베이터 그룹 — 서비스 기획 및 Flutter 앱 개발 (휠씬, 아이워치) |
 | 2024.03 ~ 2024.06 | (주) 잼코딩 | 잼코딩학원 대치캠퍼스 그룹 과외 강사, Python & 블록코딩 교육 |
 | 2024.08 ~ 2026.05 | (주) DORO | 디지털교육 현장 강사, IT 교육 및 강의 콘텐츠 개발 (Unity 12회차 교안 제작) |
-| 2025.12 ~ 2026.02 | Cirkadian | 개발팀 동계 현장실습 — BLE 스마트 조명 앱 Mellight 단독 개발 |
-| 2026.02 ~ 2026.03 | Cirkadian | 개발팀 계약직 근무 → Google Play · App Store 출시 |
-| 2025.12 ~ | 대치2동 성당 | 홈페이지 리뉴얼 5인 외주 팀 — 프론트엔드, RAG 챗봇 성능 개선, 관리자 매뉴얼 · 2026.11 공개 후 운영 중 |
+| 2025.12 ~ 2026.02 | Cirkadian | 동계 현장실습 — BLE 스마트 조명 앱 Mellight 단독 개발 |
+| 2026.02 ~ 2026.03 | Cirkadian | 프리랜서 계약 연장 → Google Play · App Store 출시 |
+| 2025.12 ~ | 대치2동 성당 | 홈페이지 리뉴얼 5인 프리랜서 팀 — 프론트엔드, RAG 챗봇 성능 개선, 관리자 매뉴얼 · 2026.11 공개 후 운영 중 |
 | 2026.02 | KICS | 한국통신학회 동계종합학술발표회 논문 발표 (MIYO, 공동저자) |
-| 2026.03 ~ 2026.08 | KORICO | 외국인 행정 AI 플랫폼 공동 창업 (U300 학생 창업유망팀 선정) — 초반 UI · React 웹 프론트엔드 |
-| 2026.06 ~ | UC Irvine | GREAT Program 여름 연구 (현지 2026.06.29~08.30, 이후 원격 지속) — HANSEL 공동 연구, arXiv 2저자 |
+| 2026.04 ~ 2026.08 | KORICO | 외국인 행정 AI 플랫폼 공동 창업 (U300 학생 창업유망팀 선정) — 초반 UI · React 웹 프론트엔드 |
+| 2026.06 ~ | UC Irvine | GREAT Program 미국 연구 (현지 2026.06.29~08.30, 이후 원격 지속) — HANSEL 공동 연구, arXiv 2저자 |
 
 </div>
 
@@ -76,7 +77,7 @@
 
 | **연도** | **대회 / 활동** | **수상 내역** |
 |----------|----------------|--------------|
-| 2026.11 | 2026 AI·SW 인재페스티벌 AI·SW중심대학 우수작품 경진대회 | 🏅 우수상 — 길벗 팀 |
+| 2026.11 | 2026 AI·SW중심대학 우수작품 경진대회 | 🏅 우수상 — 길벗 팀 |
 | 2026.09 | 국민대학교 캠퍼스타운 AI VIBE CODING 해커톤 | 🥈 최우수상 — ZZIK 팀 |
 | 2026.08 | 2026 국민대학교 캡스톤디자인 아이디어 경진대회 | 🎖️ 장려상 — 길벗 팀 |
 | 2026.05 | 2026 KMUCS EXPO (국민대 소프트웨어전공 캡스톤디자인) | 🥇 대상 (52개 팀 중 1위) — 길벗 팀 |
@@ -235,10 +236,10 @@
 |----------|-------------|----------|--------------|
 | 2026.09 ~ | [도깨비마실](https://github.com/Doggabimasil/doggabimasil-monorepo) | 유적지 해설 · AI 질문 Android 앱 — 5인 팀 SM, Spring Boot · SQLite 서버 최초 구성(Flyway 8개 테이블), Firebase 인증 · 회원 탈퇴 · 백업 복원, AWS Lightsail 배포, 커밋 43% **📱 원스토어 출시 · Google Play 테스트 중** | Java, Spring Boot, SQLite, Flyway, Firebase Auth, AWS Lightsail |
 | 2026.09 | ZZIK | 여행 사진을 사람별로 분류해 각자에게 공유하는 서비스 — 5인 해커톤 팀, AI 분석·추천 · 143명 설문 설계, 통합 검사로 워커 정지 문제 발견(157개 테스트 통과), 커밋 28% **🏆 AI VIBE CODING 해커톤 최우수상** | Python, AWS Rekognition |
-| 2026.06 ~ | [HANSEL](https://github.com/cloudsreal/hansel) | 웹 에이전트 검증 시스템 (UCI) — Online-Mind2Web 300개 중 63개 태스크 선별, 855개 스텝 근거 라벨링, 실시간 파이프라인, Second Coder(Cohen's Kappa) **📄 arXiv 2저자 · NeurIPS 2026 워크숍 포스터** | Python, Electron |
-| 2026.03 ~ 2026.08 | KORICO | 외국인 행정·비자 AI 플랫폼 — 5인 국제 팀 공동 창업, 초반 UI(React) 담당, 2026 학생 창업유망팀 300+ 선정 (현재 활동 중단) | React |
+| 2026.06 ~ | [HANSEL](https://github.com/cloudsreal/hansel) | 웹 에이전트 검증 시스템 (미국 UC Irvine 연구) — Online-Mind2Web 300개 중 63개 태스크 선별, 855개 스텝 근거 라벨링, 실시간 파이프라인, Second Coder(Cohen's Kappa) **📄 arXiv 2저자 · NeurIPS 2026 워크숍 포스터** | Python, Electron |
+| 2026.04 ~ 2026.08 | KORICO | 외국인 행정·비자 AI 플랫폼 — 5인 국제 팀 공동 창업, 초반 UI(React) 담당, 2026 학생 창업유망팀 300+ 선정 (현재 활동 중단) | React, GPT-4o, Claude |
 | 2026.01 ~ 2026.05 | [길벗](https://github.com/kookmin-sw/2026-capstone-16) | 시각장애인 보행보조 AI 앱 — WebSocket 실시간 통신, TTS, 클라이언트 TTL, 복지관 테스트 3회 반영, iOS IPA 배포, GitHub Issue/PR 템플릿 도입 **🏆 KMUCS EXPO 대상 · AI·SW중심대학 우수상 · 아이디어 경진대회 장려상** | Flutter, WebSocket, TTS, Figma |
-| 2025.12 ~ | [대치2동 성당 홈페이지 리뉴얼](https://www.dc2.or.kr/) | 5인 외주 팀 — 프론트엔드, RAG 챗봇 검색 개선(실사용 질문 60건 기준 Recall@5 0.364 → 0.945), 관리자 통합 매뉴얼 **🌐 2026.11 공개 · 운영 중 (본당 신자 약 6,800명)** | React, Vite, Tailwind CSS, RAG, BM25 |
+| 2025.12 ~ | [대치2동 성당 홈페이지 리뉴얼](https://www.dc2.or.kr/) | 5인 프리랜서 팀 — 프론트엔드, RAG 챗봇 검색 개선(실사용 질문 60건 기준 Recall@5 0.364 → 0.945), 관리자 통합 매뉴얼 **🌐 2026.11 공개 · 운영 중 (본당 신자 약 6,800명)** | React, Vite, Tailwind CSS, RAG, BM25, Figma |
 | 2025.12 ~ 2026.03 | Mellight | Cirkadian BLE 스마트 조명 앱 단독 개발 — 펌웨어 개발자와 BLE 패킷 불일치(198/196바이트, C 구조체 padding) 해결, **Google Play · App Store 출시** | Flutter, Dart, BLE, Kotlin, Swift |
 | 2025.08 ~ 2025.10 | MIYO | 감성 UX 기반 스마트시티 모바일 서비스 **🏆 K-PaaS 특별상 · 📄 KICS 논문 발표** | Flutter, Naver Map API, AI API |
 | 2025.03 ~ 2025.06 | [척척밥사](https://github.com/25-1AlphaProject/Frontend) | 국민대 교내 식당 정보 서비스 — 정보 계층 구조 개선, 재사용 위젯 설계 | Flutter, Dart, Figma |
