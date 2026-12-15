@@ -1,11 +1,13 @@
 ![header](https://capsule-render.vercel.app/api?section=header&type=waving&color=1F592E&height=300&text=Yeonju%20Hwang&fontSize=90&animation=twinkling)
 <div align="center">
 
-# 👋 Hi, I'm Frontend · Flutter Developer
+# 👋 Hi, I'm Yeonju Hwang
 
 🎓 국민대학교 소프트웨어학부 소프트웨어전공 4학년 재학 중
 
-기획부터 양대 스토어 출시까지 — 사용자가 실제로 쓰는 화면을 만드는 크로스플랫폼 앱 개발자입니다.
+📱 **Frontend · Flutter** — 기획부터 양대 스토어 출시까지, 사용자가 실제로 쓰는 화면을 만드는 크로스플랫폼 앱 개발자입니다.
+
+🛠️ **Java · Spring Boot** — 화면 뒤의 서버도 개발합니다. 회원 API를 만들고 AWS에 배포했습니다. [서버 코드](https://github.com/Doggabimasil/doggabimasil-monorepo/tree/main/backend)
 
 </div>
 
